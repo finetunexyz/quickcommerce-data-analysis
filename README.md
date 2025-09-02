@@ -60,7 +60,6 @@ CREATE TABLE zepto (
 
 ### 2. Data Import
 - Loaded CSV using pgAdmin's import feature.
-- 
 - Faced encoding issues (UTF-8 error), which were fixed by saving the CSV file using the CSV UTF-8 format.
 
 ### 3. 🔍 Data Exploration
